@@ -1,3 +1,6 @@
+
+> This repository is an archived snapshot of the distributed system we used at Ordo One, we unfortunately had to continue the development in a private repo and are unable to maintain a public version that we aren't using ourselves, but keep this published as it can be useful for someone else who wants to use Distributed Actors -- a very nice technology that we continue to use heavily today with great success. Our serialisation format (or lack thereof, as we use Simple Binary Encoding for most of our data) is also available at https://github.com/ordo-one/distributed-system.
+
 # package-distributed-system
 
 The main purpose of the library is to simplify the creation of distributed computing systems. During the development of the system, a set of services and the semantics of the interaction of services with each other are determined. The structure of the system (the number of services and their distribution across processes and physical machines) is determined by the configuration, which makes it easy to scale the computing system by adding or removing services, processes and servers.
